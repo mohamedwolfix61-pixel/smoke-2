@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <a href="#initiative">المبادرة</a>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>المكتب التنفيذي | اتحاد طلاب المدرسة</title>
@@ -476,6 +477,108 @@ img {
     }
 
 }
+        .initiative {
+    padding: 90px 6%;
+    background: #111111;
+}
+
+.initiative-intro {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 30px;
+    text-align: center;
+    border: 1px solid #55451f;
+    border-radius: 20px;
+    background: linear-gradient(145deg, #222222, #151515);
+}
+
+.initiative-intro h3 {
+    color: #d4af37;
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+.initiative-intro p {
+    color: #dddddd;
+    font-size: 18px;
+    line-height: 2;
+}
+
+.initiative-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+.initiative-card {
+    position: relative;
+    overflow: hidden;
+    padding: 30px 20px;
+    text-align: center;
+    background: linear-gradient(145deg, #222222, #151515);
+    border: 1px solid #44391f;
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.initiative-card:hover {
+    transform: translateY(-8px);
+    border-color: #d4af37;
+    box-shadow: 0 8px 25px rgba(212, 175, 55, 0.15);
+}
+
+.initiative-card span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 18px;
+    border: 1px solid #d4af37;
+    border-radius: 50%;
+    color: #d4af37;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.initiative-card h3 {
+    color: #d4af37;
+    font-size: 21px;
+    line-height: 1.7;
+}
+
+.initiative-card p {
+    color: #cccccc;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-top: 10px;
+}
+
+.initiative-heading {
+    margin-top: 70px;
+}
+
+@media (max-width: 900px) {
+
+    .initiative-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .initiative {
+        padding: 60px 5%;
+    }
+
+    .initiative-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
     </style>
 
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
@@ -592,7 +695,206 @@ img {
             </div>
 
         </section>
+<section class="initiative" id="initiative">
 
+    <h2 class="section-title">مبادرة جذور ثابتة وآفاق واعدة</h2>
+
+    <p class="section-description">
+        نعتز بهويتنا، ونقود حاضرنا، ونصنع مستقبلنا
+    </p>
+
+    <div class="initiative-intro">
+
+        <h3>عن المبادرة</h3>
+
+        <p>
+            مبادرة تربوية وتوعوية وتنموية تهدف إلى تعزيز الهوية
+            المصرية والانتماء الوطني، وتنمية مهارات القيادة
+            والعمل الجماعي، وإعداد طالب عالمي متجذر في هويته،
+            قادر على مواكبة التطور والمساهمة في خدمة المجتمع.
+        </p>
+
+    </div>
+
+    <div class="initiative-grid">
+
+        <div class="initiative-card">
+            <h3>الرؤية</h3>
+            <p>
+                اتحادات طلابية فاعلة تصنع جيلًا عالميًا
+                متجذرًا في هويته المصرية، يمتلك المعرفة
+                والمهارات والقيم.
+            </p>
+        </div>
+
+        <div class="initiative-card">
+            <h3>الرسالة</h3>
+            <p>
+                توفير بيئة مدرسية داعمة لتنمية شخصية الطالب
+                وتعزيز قيم الانتماء والقيادة والمشاركة والعمل الجماعي.
+            </p>
+        </div>
+
+        <div class="initiative-card">
+            <h3>مدة المبادرة</h3>
+            <p>من 1 نوفمبر 2026 إلى 31 ديسمبر 2026</p>
+        </div>
+
+        <div class="initiative-card">
+            <h3>المستفيدون</h3>
+            <p>الطلاب والمعلمون وأولياء الأمور.</p>
+        </div>
+
+    </div>
+
+    <h2 class="section-title initiative-heading">
+        أهداف المبادرة
+    </h2>
+
+    <div class="initiative-grid">
+
+        <div class="initiative-card">
+            <span>01</span>
+            <h3>تنمية القيادة</h3>
+            <p>تنمية مهارات القيادة والمشاركة الفعالة لدى الطلاب.</p>
+        </div>
+
+        <div class="initiative-card">
+            <span>02</span>
+            <h3>تعزيز الهوية الوطنية</h3>
+            <p>الاعتزاز بالهوية المصرية والثقافة والتاريخ الوطني.</p>
+        </div>
+
+        <div class="initiative-card">
+            <span>03</span>
+            <h3>الانفتاح العالمي</h3>
+            <p>اكتساب مهارات القرن الحادي والعشرين والتعرف على الثقافات العالمية.</p>
+        </div>
+
+        <div class="initiative-card">
+            <span>04</span>
+            <h3>العمل الجماعي</h3>
+            <p>تنمية التواصل الفعال واحترام الرأي الآخر.</p>
+        </div>
+
+        <div class="initiative-card">
+            <span>05</span>
+            <h3>الابتكار والتكنولوجيا</h3>
+            <p>توظيف التكنولوجيا والذكاء الاصطناعي في التعلم وخدمة المجتمع.</p>
+        </div>
+
+        <div class="initiative-card">
+            <span>06</span>
+            <h3>المبادرات الطلابية</h3>
+            <p>دعم المشروعات الطلابية الهادفة ذات التأثير الإيجابي.</p>
+        </div>
+
+    </div>
+
+    <h2 class="section-title initiative-heading">
+        أنشطة وفعاليات المبادرة
+    </h2>
+
+    <div class="initiative-grid">
+
+        <div class="initiative-card">
+            <span>01</span>
+            <h3>ندوة الطالب العالمي المتجذر</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>02</span>
+            <h3>إذاعة عن الطالب العالمي المتجذر</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>03</span>
+            <h3>إذاعة عن الاحترام</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>04</span>
+            <h3>الدوري الرياضي</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>05</span>
+            <h3>المجلة الرياضية</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>06</span>
+            <h3>مطويات تعريفية بالمبادرة</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>07</span>
+            <h3>ورش العمل الفنية</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>08</span>
+            <h3>ندوة القيم الأخلاقية</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>09</span>
+            <h3>المسابقة الفنية</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>10</span>
+            <h3>المسابقة الثقافية</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>11</span>
+            <h3>المسابقة البحثية</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>12</span>
+            <h3>المجلة الإلكترونية</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>13</span>
+            <h3>ندوة الذكاء الاصطناعي</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>14</span>
+            <h3>ندوة الهوية الوطنية</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>15</span>
+            <h3>ندوة الانفتاح على العالم والوعي الرقمي</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>16</span>
+            <h3>ندوة الاحترام</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>17</span>
+            <h3>إذاعة عن العالم أحمد زويل</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>18</span>
+            <h3>إذاعة لا للتنمر</h3>
+        </div>
+
+        <div class="initiative-card">
+            <span>19</span>
+            <h3>إذاعة عن حب الوطن</h3>
+        </div>
+
+    </div>
+
+</section>
         <section class="contact" id="contact">
 
             <h2 class="section-title">تابعنا</h2>
